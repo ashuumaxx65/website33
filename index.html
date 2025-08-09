@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Vardaan Clone Demo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Top Header -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="logo">Hanu<span class="accent">Man</span> Book</div>
+      <div class="top-actions">
+        <button class="link-btn">Rules</button>
+        <button class="btn signup">Signup</button>
+        <button class="btn login">Login</button>
+      </div>
+    </div>
+    <!-- Aviator Game Section (Hidden by Default) -->
+<div id="aviator-game" style="display:none; background:#fff; padding:20px; border-radius:8px; margin-top:20px;">
+  <h2 style="color:#114aa8;">Aviator</h2>
+  <div style="display:flex; align-items:center; gap:20px;">
+    <img id="plane" src="images/plane.png" style="width:80px; transition:transform 0.3s;">
+    <h1 id="multiplier" style="color:red; font-size:40px;">x1.00</h1>
+  </div>
+  <p id="status" style="font-weight:bold;"></p>
+  <button onclick="startAviator()" style="padding:10px 20px; background:#114aa8; color:#fff; border:none; border-radius:4px; cursor:pointer;">Start</button>
+</div>
+
+    <!-- Main Nav -->
+    <nav class="main-nav">
+      <ul>
+        <li class="active">Home</li>
+        <li>Cricket</li>
+        <li>Football</li>
+        <li>Tennis</li>
+        <li>Casino</li>
+        <li>Sports Book</li>
+        <li>Horse Racing</li>
+        <li>Greyhound Racing</li>
+        <li>Binary</li>
+        <li>Kabaddi</li>
+        <li>Basketball</li>
+        <li>Baseball</li>
+        <li>Table Tennis</li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Page Layout -->
+  <div class="container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-section header">Others</div>
+      <ul class="side-list">
+        <li>TP T20</li>
+        <li>TP 1 DAY</li>
+        <li>TP TEST</li>
+        <li>32 CARDS</li>
+        <li>HI LOW</li>
+        <li>POKER</li>
+        <li>QUEEN</li>
+        <li>BACCARAT</li>
+        <li>ANDAR BAHAR</li>
+        <li>ROULETTE</li>
+        <li>WORLI MATKA</li>
+      </ul>
+
+      <div class="sidebar-section header">All Sports</div>
+      <ul class="side-list small">
+        <li>Cricket</li>
+        <li>Football</li>
+        <li>Tennis</li>
+      </ul>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main">
+      <!-- Tabs -->
+      <div class="category-tabs">
+        <button class="tab active">INPLAY</button>
+        <button class="tab">CRICKET</button>
+        <button class="tab">FOOTBALL</button>
+        <button class="tab">TENNIS</button>
+        <button class="tab">CASINO</button>
+        <button class="tab">HORSE RACING</button>
+      </div>
+
+      <!-- Banners -->
+      <section class="banner-row">
+        <div class="banner">MINES</div>
+        <div class="banner">AVIATOR</div>
+        <div class="banner">LIVE PREDICTION</div>
+        <div class="banner">COLOR PREDICTION</div>
+      </section>
+
+      <h3 class="section-title">NEW LAUNCH</h3>
+
+      <!-- Game Cards -->
+      <section class="cards-grid" id="gameGrid">
+        <!-- JS will populate cards -->
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
